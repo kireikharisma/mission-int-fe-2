@@ -10,7 +10,7 @@ import Cover1 from "../assets/images/cover-content-1.png";
 export default function Home() {
   const [continueWatching, setContinueWatching] = useState([]);
 
-  // CREATE (auto add saat klik film)
+  // CREATE
   const addToContinueWatching = (movie) => {
     setContinueWatching((prev) => {
       if (prev.find((item) => item.id === movie.id)) return prev;

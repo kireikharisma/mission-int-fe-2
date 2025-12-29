@@ -1,5 +1,3 @@
-// src/data/movies.js
-
 import Movie1Poster from "../assets/images/movie-1.png";
 import Movie2Poster from "../assets/images/movie-2.png";
 import Movie3Poster from "../assets/images/movie-3.png";

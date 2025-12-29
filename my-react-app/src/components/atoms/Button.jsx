@@ -8,9 +8,9 @@ export default function Button({
   ...props
 }) {
   const variants = {
-    primary: "bg-[#0f1e93] text-white", // tombol login/register
-    google: "bg-white text-black border", // tombol Google
-    secondary: "bg-[#22282a] text-white", // tombol kecil lain
+    primary: "bg-[#0f1e93] text-white",
+    google: "bg-white text-black border",
+    secondary: "bg-[#22282a] text-white",
     disabled:
       "bg-transparent border border-gray-300 text-gray-400 font-semibold cursor-not-allowed",
   };
